@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+streamlit
+python-multipart
+pydantic
+python-dotenv
+chromadb
+sentence-transformers
+pypdf
+pillow
+pytesseract
+groq
+numpy
